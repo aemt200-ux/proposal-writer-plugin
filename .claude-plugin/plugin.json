@@ -1,0 +1,11 @@
+{
+  "name": "proposal-writer",
+  "displayName": "Proposal Writer",
+  "version": "1.0.0",
+  "description": "Turns a client brief, call notes, or an email thread into a one-page freelance proposal with scope, deliverables, two price options, a timeline, exclusions, and a next step.",
+  "author": { "name": "aemt200-ux", "url": "https://github.com/aemt200-ux" },
+  "homepage": "https://github.com/aemt200-ux/proposal-writer",
+  "repository": "https://github.com/aemt200-ux/proposal-writer-plugin",
+  "license": "MIT",
+  "keywords": ["proposal", "freelance", "client-work", "writing"]
+}
